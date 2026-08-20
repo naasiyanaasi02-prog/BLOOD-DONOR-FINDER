@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Donor</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h1>🩸 Blood Donor Finder</h1>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="emergency.html">Emergency</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Registration Form -->
+    <section class="form-container">
+
+        <h2>Donor Registration</h2>
+
+        <form id="donorForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" required>
+
+            <label>Blood Group</label>
+
+            <select id="bloodGroup" required>
+                <option value="">Select Blood Group</option>
+                <option>A+</option>
+                <option>A-</option>
+                <option>B+</option>
+                <option>B-</option>
+                <option>AB+</option>
+                <option>AB-</option>
+                <option>O+</option>
+                <option>O-</option>
+            </select>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" required>
+
+            <label>City</label>
+            <input type="text" id="city" required>
+            <button type="button" class="btn" id="locationBtn">
+                📍 Use My Location
+            </button>
+            
+            <p id="locationText"></p>
+
+            <button type="submit" class="btn">
+                Register
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="js/register.js"></script>
+
+</body>
+
+</html>

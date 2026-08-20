@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blood Donor Finder</title>
+    <link rel="manifest" href="manifest.json">
+
+     <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo">
+                <h1>Blood Donor Finder</h1>
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="search.html">Search</a></li>
+                <li><a href="emergency.html">Emergency</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h2>Save Lives by Donating Blood ❤️</h2>
+
+        <p>
+            Search blood donors, register yourself as a donor,
+            and help people during emergencies.
+        </p>
+
+        <a href="register.html" class="btn">
+            Become a Donor
+        </a>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <div class="card">
+            <h3><a href="register.html" style="text-decoration: none; color:rgb(194, 26, 26) ;" >🩸 Register</a></h3>
+            <p>Join our donor community.</p>
+        </div>
+
+        <div class="card">
+            <h3><a href="search.html" style="text-decoration: none; color:rgb(194, 26, 26) ;" >🔍Search</a></h3>
+            <p>Find donors by blood group.</p>
+        </div>
+
+        <div class="card">
+            <h3><a href="emergency.html" style="text-decoration: none; color:rgb(194, 26, 26);">🚨 Emergency</a></h3>
+            <p>Post emergency blood requests.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Offline PWA</h3>
+            <p>Access donor information even without internet.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Blood Donor Finder | College Mini Project
+        </p>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/app.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+        navigator.serviceWorker.register("service-worker.js")
+            .then(function (registration) {
+                console.log("Service Worker Registered Successfully");
+            })
+            .catch(function (error) {
+                console.log("Service Worker Registration Failed:", error);
+            });
+    });
+}
+</script>
+
+</body>
+</html>
+
+</body>
+
+</html>
